@@ -7,12 +7,12 @@ let package = Package(
     products: [
         .library(
             name: "RegulaCommon",
-            targets: ["RegulaCommonStage"]),
+            targets: ["RegulaCommon"]),
     ],
     targets: [
         .binaryTarget(
-            name: "RegulaCommonStage",
-            url: "https://pods.regulaforensics.com/Stage/RegulaCommonStage/9.12.3175/RegulaCommonStage-9.12.3175.zip",
-            checksum: "cf22a95d6a6afcc621613a3d4ebb97dc561829252ab1c5a8fbeb18f392719fcd"),
+            name: "RegulaCommon",
+            url: "https://pods.regulaforensics.com/RegulaCommon/9.11.3176/RegulaCommon-9.11.3176.zip",
+            checksum: "ee218e127da6920bab8880d6f1ead0558ec55d6dbd7a727071867d44786dbe2a"),
     ]
 )
